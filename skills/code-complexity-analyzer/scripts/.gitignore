@@ -1,0 +1,5 @@
+# Python 字节码缓存 —— 绝不能进 Skill 本体
+# (脚本已用 sys.dont_write_bytecode = True 禁写, 这里是第二道防线)
+__pycache__/
+*.py[cod]
+*.egg-info/

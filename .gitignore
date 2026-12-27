@@ -1,0 +1,31 @@
+# ---- 凭据类（绝不进版本控制）----
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+.pypirc
+credentials.json
+.netrc
+
+# ---- Python 缓存与构建产物 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 编辑器与 IDE ----
+.idea/
+.vscode/
+.trae/
+.DS_Store
+
+# ---- 归档包（本仓不含，但要防误入）----
+*.zip
+*.rar
+*.7z
